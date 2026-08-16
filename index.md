@@ -4,7 +4,7 @@ Last Updated: August 16, 2026
 
 ## What Tekkit Bot Does
 
-Tekkit Bot is a support tool for Tekkit (a Roblox script product). It provides:
+Tekkit Bot is a support tool for Tekkit. It provides:
 - Staff-only canned responses to common support questions via prefix commands (`,`)
 - A sticky message feature that maintains a pinned embed in a designated channel
 
@@ -40,5 +40,3 @@ Tekkit Bot collects minimal data:
 For privacy concerns or data deletion requests, contact: [your email]
 
 ---
-
-**Note:** Tekkit is a Roblox script product. Use of this bot constitutes agreement with Tekkit's terms of service and Roblox's policies.
